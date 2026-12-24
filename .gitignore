@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / tooling
+node_modules/
+
+# Secrets & future Stage 2 ytmusicapi local auth
+.env
+.env.*
+headers.json
+headers_auth.json
+oauth.json

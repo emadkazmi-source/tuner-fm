@@ -1,0 +1,2405 @@
+{
+  "generatedAt": "2026-12-22T05:52:47Z",
+  "adapterMode": "prototype_public_catalog",
+  "sources": {
+    "previewsAndArt": "iTunes Search API (permanent 30s AAC previewUrl)",
+    "bpmGainRank": "Deezer Public API (offline metadata only)",
+    "tags": "MusicBrainz API v2 (CC0 artist folksonomy tags)"
+  },
+  "trackCount": 48,
+  "measuredBpmCount": 16,
+  "musicbrainzTagCount": 21,
+  "tracks": [
+    {
+      "id": "trk_1451211668",
+      "videoId": null,
+      "itunesId": "1451211668",
+      "deezerId": "626163912",
+      "isrc": "USCGH1770624",
+      "title": "Keep On",
+      "artist": "Alfa Mist",
+      "album": "Antiphon",
+      "releaseYear": "2017",
+      "duration": "10:47",
+      "durationMs": 647000,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/a2/69/dca269e7-e81b-f54a-d6a6-e8e2f0cf80f6/cover.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/8e/7e/038e7e22-2ebd-91c2-d78e-46085ebef4c4/mzaf_17080027920536188767.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/keep-on/1451211664?i=1451211668&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Alfa+Mist+Keep+On",
+      "rawBpm": null,
+      "rawGainDb": -14.4,
+      "rawDeezerRank": 427761,
+      "dna": {
+        "genreVibe": 24,
+        "texture": 34,
+        "bpm": 90,
+        "energy": 39,
+        "obscurity": 45,
+        "acousticness": 79
+      },
+      "tags": {
+        "editorial": [
+          "UK Jazz",
+          "Jazz",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "uk jazz",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Rhodes Night Mist"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_282559791",
+      "videoId": null,
+      "itunesId": "282559791",
+      "deezerId": "29377601",
+      "isrc": "GBBPW0100148",
+      "title": "Avril 14th",
+      "artist": "Aphex Twin",
+      "album": "Drukqs",
+      "releaseYear": "2001",
+      "duration": "2:06",
+      "durationMs": 125520,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/75/2f/98752fcb-0c8f-1e6e-cca3-2553ac9d46ab/0801061009236.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/2d/45/c92d45c1-7d1c-718d-050c-aee958d42920/mzaf_7433632458466932814.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/avril-14th/282559693?i=282559791&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Aphex+Twin+Avril+14th",
+      "rawBpm": null,
+      "rawGainDb": -21.4,
+      "rawDeezerRank": 775664,
+      "dna": {
+        "genreVibe": 62,
+        "texture": 92,
+        "bpm": 79,
+        "energy": 11,
+        "obscurity": 10,
+        "acousticness": 47
+      },
+      "tags": {
+        "editorial": [
+          "Ambient Electronic",
+          "Electronic",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "electronic",
+          "idm",
+          "ambient",
+          "experimental",
+          "ambient techno"
+        ],
+        "textureLabel": "Felt Piano Micro-Click"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_905117688",
+      "videoId": null,
+      "itunesId": "905117688",
+      "deezerId": "66687287",
+      "isrc": "USAK20300006",
+      "title": "That's Us/Wild Combination",
+      "artist": "Arthur Russell",
+      "album": "Calling Out of Context",
+      "releaseYear": "2004",
+      "duration": "6:58",
+      "durationMs": 418493,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/14/ed/5414edcc-5808-c79b-1d60-dab0e128e23f/cover.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/ad/d5/97add57e-8e51-344d-dbdc-9466c93e1746/mzaf_15848017853949657870.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/thats-us-wild-combination/905117652?i=905117688&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Arthur+Russell+That%27s+Us%2FWild+Combination",
+      "rawBpm": 136.4,
+      "rawGainDb": -13.3,
+      "rawDeezerRank": 264257,
+      "dna": {
+        "genreVibe": 40,
+        "texture": 50,
+        "bpm": 136,
+        "energy": 44,
+        "obscurity": 71,
+        "acousticness": 66
+      },
+      "tags": {
+        "editorial": [
+          "Art Pop",
+          "Alternative",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "disco",
+          "alternative rock",
+          "dance",
+          "experimental",
+          "minimal"
+        ],
+        "textureLabel": "Cello & Disco Echo"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1434894461",
+      "videoId": null,
+      "itunesId": "1434894461",
+      "deezerId": "79143149",
+      "isrc": "USDBY1400470",
+      "title": "King Tubby Meets the Rockers Uptown",
+      "artist": "Augustus Pablo",
+      "album": "Reggae Roots: 1972-1995, Vol.5",
+      "releaseYear": "1995",
+      "duration": "2:31",
+      "durationMs": 150867,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e4/cf/b3/e4cfb33e-9832-7088-fc9d-8697ba25eb03/06UMGIM04191.rgb.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/fa/68/06fa6828-797d-a232-f469-52d75b8d7340/mzaf_4065148652412408488.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/king-tubby-meets-the-rockers-uptown/1434894136?i=1434894461&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Augustus+Pablo+King+Tubby+Meets+the+Rockers+Uptown",
+      "rawBpm": 131.7,
+      "rawGainDb": -14.2,
+      "rawDeezerRank": 303252,
+      "dna": {
+        "genreVibe": 20,
+        "texture": 42,
+        "bpm": 132,
+        "energy": 36,
+        "obscurity": 62,
+        "acousticness": 83
+      },
+      "tags": {
+        "editorial": [
+          "Dub",
+          "Rock",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "dub",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Spring Tank Dub Echo"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1608122095",
+      "videoId": null,
+      "itunesId": "1608122095",
+      "deezerId": "1642096222",
+      "isrc": "USD8D1634003",
+      "title": "Time Moves Slow",
+      "artist": "BADBADNOTGOOD & Samuel T. Herring",
+      "album": "IV",
+      "releaseYear": "2016",
+      "duration": "4:34",
+      "durationMs": 273864,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cf/7a/c1/cf7ac163-867a-3d6a-6613-abb7d594aad0/196626360007.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/a8/65/06a86591-20cb-4c6e-ec2e-a88fee4e3838/mzaf_7792648677040532413.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/time-moves-slow/1608122086?i=1608122095&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=BADBADNOTGOOD+%26+Samuel+T.+Herring+Time+Moves+Slow",
+      "rawBpm": null,
+      "rawGainDb": -13.0,
+      "rawDeezerRank": 600844,
+      "dna": {
+        "genreVibe": 18,
+        "texture": 46,
+        "bpm": 76,
+        "energy": 35,
+        "obscurity": 25,
+        "acousticness": 84
+      },
+      "tags": {
+        "editorial": [
+          "Jazz Soul",
+          "Jazz",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "jazz soul",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Brush Snare Velvet"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_997914096",
+      "videoId": null,
+      "itunesId": "997914096",
+      "deezerId": "1137148802",
+      "isrc": "USSUB1512203",
+      "title": "Space Song",
+      "artist": "Beach House",
+      "album": "Depression Cherry",
+      "releaseYear": "2015",
+      "duration": "5:20",
+      "durationMs": 320467,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/e0/d5/09e0d559-0682-f0f0-5e0c-3cd11e3114fd/beachhouse_depressioncherry_2400_300.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/61/14/416114cc-282e-4c76-2808-a3eb9c3f973d/mzaf_6665874998714897722.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/space-song/997913392?i=997914096&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Beach+House+Space+Song",
+      "rawBpm": null,
+      "rawGainDb": -8.9,
+      "rawDeezerRank": 482815,
+      "dna": {
+        "genreVibe": 50,
+        "texture": 82,
+        "bpm": 74,
+        "energy": 51,
+        "obscurity": 37,
+        "acousticness": 58
+      },
+      "tags": {
+        "editorial": [
+          "Dream Pop",
+          "Alternative",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "dream pop",
+          "organic",
+          "atmospheric"
+        ],
+        "textureLabel": "Cathedral Slide Organ"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1240586502",
+      "videoId": null,
+      "itunesId": "1240586502",
+      "deezerId": "389034231",
+      "isrc": "GBCFB1700229",
+      "title": "Glue",
+      "artist": "Bicep",
+      "album": "Bicep",
+      "releaseYear": "2017",
+      "duration": "4:29",
+      "durationMs": 269150,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/79/cf/44/79cf445f-4b04-7a27-54a4-cdf57cf1d6ac/5054429119084.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/9c/f6/7c9cf6b3-424a-3cce-96c3-c192b2f6e566/mzaf_4559815962369019993.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/glue/1240586047?i=1240586502&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Bicep+Glue",
+      "rawBpm": 130.0,
+      "rawGainDb": -11.6,
+      "rawDeezerRank": 738391,
+      "dna": {
+        "genreVibe": 96,
+        "texture": 36,
+        "bpm": 130,
+        "energy": 71,
+        "obscurity": 13,
+        "acousticness": 18
+      },
+      "tags": {
+        "editorial": [
+          "UK Breakbeat",
+          "Electronic",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "electronic",
+          "house",
+          "techno",
+          "stutter house",
+          "leftfield"
+        ],
+        "textureLabel": "Rave String Wash"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1751255078",
+      "videoId": null,
+      "itunesId": "1751255078",
+      "deezerId": "2840205812",
+      "isrc": "US2U61725502",
+      "title": "Shark Smile",
+      "artist": "Big Thief",
+      "album": "Capacity",
+      "releaseYear": "2017",
+      "duration": "3:58",
+      "durationMs": 237627,
+      "inUserLibrary": true,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/f2/e7/a8f2e7cd-9052-bb15-951e-0e820e32bff6/191400075450.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/b7/48/41b7483f-5e72-52d3-27bf-1624468d8036/mzaf_3074730999820149211.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/shark-smile/1751255074?i=1751255078&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Big+Thief+Shark+Smile",
+      "rawBpm": null,
+      "rawGainDb": -9.7,
+      "rawDeezerRank": 446841,
+      "dna": {
+        "genreVibe": 4,
+        "texture": 36,
+        "bpm": 116,
+        "energy": 61,
+        "obscurity": 43,
+        "acousticness": 96
+      },
+      "tags": {
+        "editorial": [
+          "Indie Folk",
+          "Alternative",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "indie rock",
+          "folk rock",
+          "alternative rock",
+          "psychedelic rock",
+          "americana"
+        ],
+        "textureLabel": "Road-Worn Stratocaster"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1413299301",
+      "videoId": null,
+      "itunesId": "1413299301",
+      "deezerId": "539920562",
+      "isrc": "GBCEL1800202",
+      "title": "Charcoal Baby",
+      "artist": "Blood Orange",
+      "album": "Negro Swan",
+      "releaseYear": "2018",
+      "duration": "4:02",
+      "durationMs": 242341,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/98/ba/b498ba20-cef3-aef7-3327-280a981c8527/887828042166.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/e1/7f/4ee17fe6-b996-f46f-0b00-d5361b802cef/mzaf_6942069272625135481.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/charcoal-baby/1413298173?i=1413299301&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Blood+Orange+Charcoal+Baby",
+      "rawBpm": 91.7,
+      "rawGainDb": -10.4,
+      "rawDeezerRank": 539587,
+      "dna": {
+        "genreVibe": 48,
+        "texture": 44,
+        "bpm": 92,
+        "energy": 57,
+        "obscurity": 28,
+        "acousticness": 59
+      },
+      "tags": {
+        "editorial": [
+          "Alt R&B",
+          "Alternative",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "alt r&b",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Shimmering 80s Guitar"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_305111617",
+      "videoId": null,
+      "itunesId": "305111617",
+      "deezerId": "29374671",
+      "isrc": "GBBPW9900176",
+      "title": "Come On Let's Go",
+      "artist": "Broadcast",
+      "album": "Come On Let's Go - EP",
+      "releaseYear": "2000",
+      "duration": "3:17",
+      "durationMs": 197213,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/a6/84/cc/mzi.ijhsrrjx.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/9d/f5/b39df589-fc89-8a12-d94a-bf1d2bef29ca/mzaf_8870053508917063565.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/come-on-lets-go/305111517?i=305111617&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Broadcast+Come+On+Let%27s+Go",
+      "rawBpm": 114.5,
+      "rawGainDb": -12.0,
+      "rawDeezerRank": 349758,
+      "dna": {
+        "genreVibe": 52,
+        "texture": 58,
+        "bpm": 114,
+        "energy": 51,
+        "obscurity": 55,
+        "acousticness": 56
+      },
+      "tags": {
+        "editorial": [
+          "Psych Pop",
+          "Alternative",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "indietronica",
+          "electronic",
+          "dream pop",
+          "warp",
+          "avant-garde pop"
+        ],
+        "textureLabel": "Warm Vintage Synth"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_893175788",
+      "videoId": null,
+      "itunesId": "893175788",
+      "deezerId": "80546728",
+      "isrc": "GBLZC0700013",
+      "title": "Archangel",
+      "artist": "Burial",
+      "album": "Untrue",
+      "releaseYear": "2007",
+      "duration": "3:58",
+      "durationMs": 238427,
+      "inUserLibrary": true,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9d/0f/1c/9d0f1c2b-2fae-d8ac-3920-ce9ec5bc85b5/7982.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/80/ea/fd80eabb-293c-3f0f-f8eb-aa2fe01092e7/mzaf_11630702710896917232.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/archangel/893175779?i=893175788&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Burial+Archangel",
+      "rawBpm": 135.1,
+      "rawGainDb": -11.4,
+      "rawDeezerRank": 227068,
+      "dna": {
+        "genreVibe": 96,
+        "texture": 68,
+        "bpm": 135,
+        "energy": 48,
+        "obscurity": 77,
+        "acousticness": 18
+      },
+      "tags": {
+        "editorial": [
+          "UK Garage",
+          "Electronic",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "future garage",
+          "dubstep",
+          "ambient",
+          "electronic",
+          "2-step"
+        ],
+        "textureLabel": "Rain & Shuffled Hats"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1220608812",
+      "videoId": null,
+      "itunesId": "1220608812",
+      "deezerId": "75457546",
+      "isrc": "DEX170420804",
+      "title": "Vitamin C",
+      "artist": "Can",
+      "album": "The Singles",
+      "releaseYear": "1972",
+      "duration": "3:33",
+      "durationMs": 213160,
+      "inUserLibrary": true,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/de/a7/ba/dea7ba27-2386-788b-768c-c5d5e0baf8bd/724596968260.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/71/6c/01716c1a-2561-6124-07de-be944f6591f3/mzaf_2761929683308078114.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/vitamin-c/1220608584?i=1220608812&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Can+Vitamin+C",
+      "rawBpm": 116.8,
+      "rawGainDb": -16.3,
+      "rawDeezerRank": 222286,
+      "dna": {
+        "genreVibe": 19,
+        "texture": 20,
+        "bpm": 117,
+        "energy": 42,
+        "obscurity": 79,
+        "acousticness": 84
+      },
+      "tags": {
+        "editorial": [
+          "Krautrock",
+          "Alternative",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "krautrock",
+          "experimental rock",
+          "psychedelic rock",
+          "german",
+          "avant-garde"
+        ],
+        "textureLabel": "Locked Tape Groove"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1643185179",
+      "videoId": null,
+      "itunesId": "1643185179",
+      "deezerId": "1408396012",
+      "isrc": "ITB262100900",
+      "title": "Marechià",
+      "artist": "Celia Kameni & Nu Genea",
+      "album": "Nova Tunes 4.3",
+      "releaseYear": "2021",
+      "duration": "4:25",
+      "durationMs": 264547,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/99/26/0f/99260f34-a3c0-8885-da94-63076fb78c40/3663729216465_cover.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3b/58/5e/3b585e84-8169-ef9d-42a7-967ae50f14b1/mzaf_14596731366273435532.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/marechi%C3%A0/1643184900?i=1643185179&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Celia+Kameni+%26+Nu+Genea+Marechi%C3%A0",
+      "rawBpm": null,
+      "rawGainDb": -15.4,
+      "rawDeezerRank": 518564,
+      "dna": {
+        "genreVibe": 44,
+        "texture": 20,
+        "bpm": 118,
+        "energy": 48,
+        "obscurity": 31,
+        "acousticness": 63
+      },
+      "tags": {
+        "editorial": [
+          "Mediterranean Disco",
+          "Worldwide",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "mediterranean disco",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Breezy Horn Disco"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1504276747",
+      "videoId": null,
+      "itunesId": "1504276747",
+      "deezerId": "913470032",
+      "isrc": "UKMEH2000058",
+      "title": "When I'm in Your Arms",
+      "artist": "Cleo Sol",
+      "album": "Rose in the Dark",
+      "releaseYear": "2020",
+      "duration": "5:35",
+      "durationMs": 335310,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a4/d3/aa/a4d3aadc-014d-7cdc-5e8b-ec0dcf2bf12b/859734840785_cover.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/b0/79/b6b079c1-a96d-8f38-5f95-5a614631fef4/mzaf_10142496553900953099.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/when-im-in-your-arms/1504276245?i=1504276747&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Cleo+Sol+When+I%27m+in+Your+Arms",
+      "rawBpm": null,
+      "rawGainDb": -11.3,
+      "rawDeezerRank": 528838,
+      "dna": {
+        "genreVibe": 4,
+        "texture": 48,
+        "bpm": 82,
+        "energy": 43,
+        "obscurity": 30,
+        "acousticness": 96
+      },
+      "tags": {
+        "editorial": [
+          "Warm Soul",
+          "R&B/Soul",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "neo-soul",
+          "acoustic",
+          "soul",
+          "r&b",
+          "r&b/soul"
+        ],
+        "textureLabel": "Tape Drum Intimacy"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_258200075",
+      "videoId": null,
+      "itunesId": "258200075",
+      "deezerId": "942505",
+      "isrc": "GBAFL9000039",
+      "title": "Heaven or Las Vegas",
+      "artist": "Cocteau Twins",
+      "album": "Heaven Or Las Vegas (Remastered)",
+      "releaseYear": "1990",
+      "duration": "4:58",
+      "durationMs": 298400,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/76/cd/61/76cd61e7-0714-dce5-c48e-0f05f8fcb84b/652637001280.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/32/ee/2f32ee9d-10cd-459e-b451-abaf4a49b803/mzaf_16630779446858414543.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/heaven-or-las-vegas/258198881?i=258200075&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Cocteau+Twins+Heaven+or+Las+Vegas",
+      "rawBpm": null,
+      "rawGainDb": -7.9,
+      "rawDeezerRank": 651444,
+      "dna": {
+        "genreVibe": 33,
+        "texture": 78,
+        "bpm": 105,
+        "energy": 71,
+        "obscurity": 17,
+        "acousticness": 82
+      },
+      "tags": {
+        "editorial": [
+          "Dream Pop",
+          "Rock",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "dream pop",
+          "ethereal wave",
+          "shoegaze",
+          "post-punk",
+          "gothic rock"
+        ],
+        "textureLabel": "Chorus Guitar Bloom"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1783165451",
+      "videoId": null,
+      "itunesId": "1783165451",
+      "deezerId": "3124621931",
+      "isrc": "GB8A91200030",
+      "title": "Dove",
+      "artist": "Cymande",
+      "album": "Cymande",
+      "releaseYear": "1972",
+      "duration": "10:55",
+      "durationMs": 655440,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/bb/83/6cbb8378-6b01-4aeb-e5db-32c081231bca/0720841302506_Cover.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/7d/d5/637dd5b4-5428-dafe-3b90-4015b6e256f8/mzaf_93826879568719153.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/dove/1783165176?i=1783165451&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Cymande+Dove",
+      "rawBpm": null,
+      "rawGainDb": -13.4,
+      "rawDeezerRank": 516108,
+      "dna": {
+        "genreVibe": 10,
+        "texture": 38,
+        "bpm": 92,
+        "energy": 38,
+        "obscurity": 32,
+        "acousticness": 91
+      },
+      "tags": {
+        "editorial": [
+          "Psychedelic Soul",
+          "R&B/Soul",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "psychedelic soul",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Conga & Flute Drift"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1660486423",
+      "videoId": null,
+      "itunesId": "1660486423",
+      "deezerId": "2075765277",
+      "isrc": "GBAQH9600061",
+      "title": "Midnight In a Perfect World",
+      "artist": "DJ Shadow",
+      "album": "Endtroducing.....",
+      "releaseYear": "1996",
+      "duration": "4:58",
+      "durationMs": 298373,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0d/14/6d/0d146d5c-44c5-22e2-c596-2242180f4774/5400863103361_cover.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/3f/ef/de3fef5c-45b6-c406-74b3-19b1a7d36801/mzaf_5889275247233806044.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/midnight-in-a-perfect-world/1660485817?i=1660486423&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=DJ+Shadow+Midnight+In+a+Perfect+World",
+      "rawBpm": null,
+      "rawGainDb": -9.5,
+      "rawDeezerRank": 513697,
+      "dna": {
+        "genreVibe": 71,
+        "texture": 46,
+        "bpm": 82,
+        "energy": 60,
+        "obscurity": 35,
+        "acousticness": 40
+      },
+      "tags": {
+        "editorial": [
+          "Trip-Hop",
+          "Hip-Hop/Rap",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "electronic",
+          "hip hop",
+          "turntablism",
+          "instrumental hip hop",
+          "trip hop"
+        ],
+        "textureLabel": "Sub-Heavy Crate Dig"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1537526295",
+      "videoId": null,
+      "itunesId": "1537526295",
+      "deezerId": "1122841902",
+      "isrc": "GBAFL2000393",
+      "title": "Scratchcard Lanyard",
+      "artist": "Dry Cleaning",
+      "album": "Scratchcard Lanyard - Single",
+      "releaseYear": "2020",
+      "duration": "4:07",
+      "durationMs": 246600,
+      "inUserLibrary": true,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/22/17/1c/22171cd9-9e51-c515-1528-c2486cedad2a/191400033450.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b4/ac/42/b4ac4279-da7a-5124-5f51-344829f9e1d2/mzaf_16544354498031949144.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/scratchcard-lanyard/1537526290?i=1537526295&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Dry+Cleaning+Scratchcard+Lanyard",
+      "rawBpm": null,
+      "rawGainDb": -7.4,
+      "rawDeezerRank": 200959,
+      "dna": {
+        "genreVibe": 16,
+        "texture": 26,
+        "bpm": 138,
+        "energy": 77,
+        "obscurity": 85,
+        "acousticness": 86
+      },
+      "tags": {
+        "editorial": [
+          "Post-Punk",
+          "Alternative",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "post-punk",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Spoken Post-Punk"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1440756135",
+      "videoId": null,
+      "itunesId": "1440756135",
+      "deezerId": "2122740",
+      "isrc": "USMO10001020",
+      "title": "Didn't Cha Know",
+      "artist": "Erykah Badu",
+      "album": "Mama's Gun",
+      "releaseYear": "2000",
+      "duration": "3:59",
+      "durationMs": 238733,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/63/9c/05/639c0568-e961-2146-f4cb-819a1f9226d3/06UMGIM01547.rgb.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/09/d9/ac09d9cb-7234-ad06-7657-41adc3fe1732/mzaf_2376722871755655843.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/didnt-cha-know/1440755899?i=1440756135&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Erykah+Badu+Didn%27t+Cha+Know",
+      "rawBpm": 135.1,
+      "rawGainDb": -12.2,
+      "rawDeezerRank": 639971,
+      "dna": {
+        "genreVibe": 34,
+        "texture": 32,
+        "bpm": 135,
+        "energy": 45,
+        "obscurity": 18,
+        "acousticness": 71
+      },
+      "tags": {
+        "editorial": [
+          "Neo-Soul",
+          "R&B/Soul",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "neo-soul",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Thick Sub & Rhodes"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1475361073",
+      "videoId": null,
+      "itunesId": "1475361073",
+      "deezerId": "763460232",
+      "isrc": "GBCFB1900157",
+      "title": "Bias",
+      "artist": "Floating Points",
+      "album": "Crush",
+      "releaseYear": "2019",
+      "duration": "5:08",
+      "durationMs": 308080,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/17/99/a61799d7-ac93-031d-e58c-44d4674576cb/5054429138481.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/18/88/1a18880f-27b6-bb6d-8dc4-9e0e3df02f07/mzaf_14622190590201418296.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/bias/1475361065?i=1475361073&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Floating+Points+Bias",
+      "rawBpm": null,
+      "rawGainDb": -13.3,
+      "rawDeezerRank": 283493,
+      "dna": {
+        "genreVibe": 96,
+        "texture": 18,
+        "bpm": 126,
+        "energy": 61,
+        "obscurity": 67,
+        "acousticness": 18
+      },
+      "tags": {
+        "editorial": [
+          "Leftfield Club",
+          "Electronic",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "electronic",
+          "dubstep",
+          "house",
+          "tech house",
+          "progressive house"
+        ],
+        "textureLabel": "Modular Acid Swing"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1288518126",
+      "videoId": null,
+      "itunesId": "1288518126",
+      "deezerId": "410613892",
+      "isrc": "GBXNG1744401",
+      "title": "Two Thousand and Seventeen",
+      "artist": "Four Tet",
+      "album": "New Energy",
+      "releaseYear": "2017",
+      "duration": "4:12",
+      "durationMs": 252256,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/aa/99/b5/aa99b504-2656-85c4-965a-3bc80e52d0f2/666017319728_cover.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/f2/fa/20f2fa81-909b-929f-312e-efa63cf1721b/mzaf_13248990318284420538.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/two-thousand-and-seventeen/1288517633?i=1288518126&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Four+Tet+Two+Thousand+and+Seventeen",
+      "rawBpm": 150.9,
+      "rawGainDb": -9.2,
+      "rawDeezerRank": 467219,
+      "dna": {
+        "genreVibe": 76,
+        "texture": 64,
+        "bpm": 151,
+        "energy": 53,
+        "obscurity": 40,
+        "acousticness": 36
+      },
+      "tags": {
+        "editorial": [
+          "Leftfield Electronic",
+          "Electronic",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "leftfield electronic",
+          "electronic",
+          "atmospheric"
+        ],
+        "textureLabel": "Plucked Micro-Loops"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1589225338",
+      "videoId": null,
+      "itunesId": "1589225338",
+      "deezerId": "873693042",
+      "isrc": "USWB10501550",
+      "title": "Damaged Goods",
+      "artist": "Gang of Four",
+      "album": "Entertainment!",
+      "releaseYear": "1979",
+      "duration": "3:27",
+      "durationMs": 206787,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/de/5d/41/de5d41cf-eed8-3819-86dc-9f0a136efabe/191401156462.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/43/40/b7/4340b723-cdd3-1366-1b6b-58082c531eec/mzaf_378140571503420964.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/damaged-goods/1589225331?i=1589225338&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Gang+of+Four+Damaged+Goods",
+      "rawBpm": null,
+      "rawGainDb": -10.2,
+      "rawDeezerRank": 219984,
+      "dna": {
+        "genreVibe": 10,
+        "texture": 16,
+        "bpm": 135,
+        "energy": 76,
+        "obscurity": 81,
+        "acousticness": 91
+      },
+      "tags": {
+        "editorial": [
+          "Post-Punk",
+          "Alternative",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "post-punk",
+          "new wave",
+          "art punk",
+          "alternative dance",
+          "dance-punk"
+        ],
+        "textureLabel": "Angular Dry Guitars"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_434319461",
+      "videoId": null,
+      "itunesId": "434319461",
+      "deezerId": "64428756",
+      "isrc": "USI4R1115074",
+      "title": "Heavy Water / I'd Rather Be Sleeping",
+      "artist": "Grouper",
+      "album": "Dragging a Dead Deer Up a Hill",
+      "releaseYear": "2008",
+      "duration": "2:53",
+      "durationMs": 173027,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/c4/d1/83c4d1e8-0735-ca6d-5e3e-bbbac99cef41/mzi.euplhgfk.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/6f/1c/0d6f1cb0-b93d-60e9-de52-d5fbaf39f356/mzaf_3007286589104777751.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/heavy-water-id-rather-be-sleeping/434319411?i=434319461&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Grouper+Heavy+Water+%2F+I%27d+Rather+Be+Sleeping",
+      "rawBpm": null,
+      "rawGainDb": -12.9,
+      "rawDeezerRank": 295787,
+      "dna": {
+        "genreVibe": 26,
+        "texture": 94,
+        "bpm": 76,
+        "energy": 24,
+        "obscurity": 65,
+        "acousticness": 88
+      },
+      "tags": {
+        "editorial": [
+          "Ambient Folk",
+          "Alternative",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "ambient folk",
+          "organic",
+          "atmospheric"
+        ],
+        "textureLabel": "Submerged Tape Haze"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1692856324",
+      "videoId": null,
+      "itunesId": "1692856324",
+      "deezerId": "2330191325",
+      "isrc": "USQX91301416",
+      "title": "Nakamarra",
+      "artist": "Hiatus Kaiyote",
+      "album": "Tawk Tomahawk",
+      "releaseYear": "2012",
+      "duration": "4:34",
+      "durationMs": 274213,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f2/56/b1/f256b166-bdfb-2ee0-c9fb-ca6950129d98/artwork.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/8b/f3/688bf36b-f491-3d72-3500-9c8234fad1fc/mzaf_14488602946420162711.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/nakamarra/1692856313?i=1692856324&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Hiatus+Kaiyote+Nakamarra",
+      "rawBpm": null,
+      "rawGainDb": -9.0,
+      "rawDeezerRank": 462572,
+      "dna": {
+        "genreVibe": 26,
+        "texture": 26,
+        "bpm": 86,
+        "energy": 61,
+        "obscurity": 41,
+        "acousticness": 77
+      },
+      "tags": {
+        "editorial": [
+          "Neo-Soul",
+          "R&B/Soul",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "neo soul",
+          "experimental",
+          "r&b"
+        ],
+        "textureLabel": "Elastic Pocket Groove"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1790520016",
+      "videoId": null,
+      "itunesId": "1790520016",
+      "deezerId": "3185163871",
+      "isrc": "USDEA2019205",
+      "title": "GREEN",
+      "artist": "Hiroshi Yoshimura",
+      "album": "Green (SFX Version)",
+      "releaseYear": "1986",
+      "duration": "5:22",
+      "durationMs": 321667,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/79/67/207967c2-6eee-a6c8-08b8-808a683a43e9/10868.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/c6/4b/68c64b85-3c03-83f9-fced-a22ab3d06afe/mzaf_4491478313969571420.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/green/1790519997?i=1790520016&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Hiroshi+Yoshimura+GREEN",
+      "rawBpm": null,
+      "rawGainDb": -19.5,
+      "rawDeezerRank": 369536,
+      "dna": {
+        "genreVibe": 72,
+        "texture": 95,
+        "bpm": 74,
+        "energy": 10,
+        "obscurity": 52,
+        "acousticness": 39
+      },
+      "tags": {
+        "editorial": [
+          "Ambient",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "ambient",
+          "electronic",
+          "atmospheric"
+        ],
+        "textureLabel": "Dewdrop Synth Bell"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_108232756",
+      "videoId": null,
+      "itunesId": "108232756",
+      "deezerId": "445960982",
+      "isrc": "US2S70626018",
+      "title": "Don't Cry",
+      "artist": "J Dilla",
+      "album": "Donuts",
+      "releaseYear": "2006",
+      "duration": "1:59",
+      "durationMs": 119387,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/d3/c5/63d3c537-ac30-86e7-8e69-8a03a5346209/792.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/6e/8f/d66e8fb9-a2db-6a46-11dc-65feebcafabb/mzaf_13391691656049244074.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/dont-cry/108233171?i=108232756&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=J+Dilla+Don%27t+Cry",
+      "rawBpm": null,
+      "rawGainDb": -9.8,
+      "rawDeezerRank": 416488,
+      "dna": {
+        "genreVibe": 46,
+        "texture": 13,
+        "bpm": 91,
+        "energy": 56,
+        "obscurity": 46,
+        "acousticness": 61
+      },
+      "tags": {
+        "editorial": [
+          "Boom Bap",
+          "Hip-Hop/Rap",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "hip hop",
+          "instrumental hip hop",
+          "hip-hop",
+          "experimental",
+          "soul"
+        ],
+        "textureLabel": "Swung MPC Chops"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1477866124",
+      "videoId": null,
+      "itunesId": "1477866124",
+      "deezerId": "740240082",
+      "isrc": "GBHQT0900027",
+      "title": "Hyph Mngo",
+      "artist": "Joy Orbison",
+      "album": "Hyph Mngo / Wet Look - Single",
+      "releaseYear": "2009",
+      "duration": "5:38",
+      "durationMs": 338413,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/f4/06/6bf40653-8abd-5855-ba88-4e5a6213fcf7/5055317202888_01_img001.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/24/8a/50248a40-9d7f-2be2-e67e-2b9415f07df5/mzaf_8716837885947021471.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/hyph-mngo/1477866123?i=1477866124&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Joy+Orbison+Hyph+Mngo",
+      "rawBpm": null,
+      "rawGainDb": -10.1,
+      "rawDeezerRank": 223294,
+      "dna": {
+        "genreVibe": 96,
+        "texture": 29,
+        "bpm": 136,
+        "energy": 70,
+        "obscurity": 78,
+        "acousticness": 18
+      },
+      "tags": {
+        "editorial": [
+          "UK Garage",
+          "Electronic",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "dubstep",
+          "house",
+          "uk garage",
+          "trip hop",
+          "uk funky"
+        ],
+        "textureLabel": "Warm Sub-Bass Skip"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1511008797",
+      "videoId": null,
+      "itunesId": "1511008797",
+      "deezerId": "966976882",
+      "isrc": "GBCFB2000123",
+      "title": "Inspirit",
+      "artist": "Julianna Barwick",
+      "album": "Healing Is a Miracle",
+      "releaseYear": "2020",
+      "duration": "4:13",
+      "durationMs": 252736,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/ff/b5/b8ffb520-7a9e-cca3-7046-d0d32afe104b/5054429141375.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/c1/c7/3bc1c7be-51c7-774f-e186-c6932543c28c/mzaf_5832384536900141228.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/inspirit/1511008796?i=1511008797&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Julianna+Barwick+Inspirit",
+      "rawBpm": null,
+      "rawGainDb": -10.1,
+      "rawDeezerRank": 302860,
+      "dna": {
+        "genreVibe": 55,
+        "texture": 97,
+        "bpm": 74,
+        "energy": 32,
+        "obscurity": 64,
+        "acousticness": 53
+      },
+      "tags": {
+        "editorial": [
+          "Ambient Choral",
+          "Electronic",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "ambient",
+          "new age",
+          "neoclassical new age",
+          "ethereal",
+          "electronic"
+        ],
+        "textureLabel": "Looping Voice Drift"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1195776777",
+      "videoId": null,
+      "itunesId": "1195776777",
+      "deezerId": null,
+      "isrc": null,
+      "title": "Treacle Manifestations",
+      "artist": "Kaidi Tatham",
+      "album": "Changing Times - EP",
+      "releaseYear": "2017",
+      "duration": "5:20",
+      "durationMs": 320237,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3d/2b/dd/3d2bdd0f-a61b-4943-9a96-a1491bb0868b/5050580663480.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/27/ea/d927ea97-4a4b-1d6e-acf6-3299bff10de3/mzaf_3831909994208000366.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/treacle-manifestations/1195776607?i=1195776777&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Kaidi+Tatham+Treacle+Manifestations",
+      "rawBpm": null,
+      "rawGainDb": null,
+      "rawDeezerRank": null,
+      "dna": {
+        "genreVibe": 66,
+        "texture": 16,
+        "bpm": 124,
+        "energy": 72,
+        "obscurity": 68,
+        "acousticness": 44
+      },
+      "tags": {
+        "editorial": [
+          "Broken Beat",
+          "Breakbeat",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "broken beat",
+          "electronic",
+          "rhythmic"
+        ],
+        "textureLabel": "Syncopated Bruk"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "curated_fallback",
+        "obscuritySource": "estimated_fallback",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1098176721",
+      "videoId": null,
+      "itunesId": "1098176721",
+      "deezerId": "2950477131",
+      "isrc": "GB5EM1501518",
+      "title": "People Everywhere (Still Alive)",
+      "artist": "Khruangbin",
+      "album": "The Universe Smiles Upon You",
+      "releaseYear": "2015",
+      "duration": "2:39",
+      "durationMs": 159013,
+      "inUserLibrary": true,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/08/d9/24/08d924cf-3f00-268c-c772-58b7f96b5797/5060391090474_cover.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/dd/9e/74dd9ed2-e028-1d5f-e93c-97d8a1a2f4ce/mzaf_16110595999947330588.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/people-everywhere-still-alive/1098176465?i=1098176721&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Khruangbin+People+Everywhere+%28Still+Alive%29",
+      "rawBpm": null,
+      "rawGainDb": -16.4,
+      "rawDeezerRank": 515644,
+      "dna": {
+        "genreVibe": 14,
+        "texture": 28,
+        "bpm": 120,
+        "energy": 39,
+        "obscurity": 33,
+        "acousticness": 88
+      },
+      "tags": {
+        "editorial": [
+          "Global Funk",
+          "Alternative",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "global funk",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Spring Reverb Strat"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1444093551",
+      "videoId": null,
+      "itunesId": "1444093551",
+      "deezerId": "634440992",
+      "isrc": "USBN20300102",
+      "title": "Slim's Return",
+      "artist": "Madlib",
+      "album": "Shades of Blue: Madlib Invades Blue Note",
+      "releaseYear": "2003",
+      "duration": "3:56",
+      "durationMs": 236289,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0d/96/1d/0d961d09-8e54-e2f5-f5ce-b08690b1e797/00602537641079.rgb.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/f3/81/7ef381fb-c6ef-efee-f93b-b458485d1e38/mzaf_7638513800279444663.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/slims-return/1444093548?i=1444093551&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Madlib+Slim%27s+Return",
+      "rawBpm": 182.1,
+      "rawGainDb": -10.7,
+      "rawDeezerRank": 305834,
+      "dna": {
+        "genreVibe": 32,
+        "texture": 18,
+        "bpm": 91,
+        "energy": 51,
+        "obscurity": 61,
+        "acousticness": 72
+      },
+      "tags": {
+        "editorial": [
+          "Jazz Hip-Hop",
+          "Jazz",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "jazz hip-hop",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Vinyl Crackle Horn"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1719975688",
+      "videoId": null,
+      "itunesId": "1719975688",
+      "deezerId": "2579890802",
+      "isrc": "TCADM1873570",
+      "title": "Show Me How",
+      "artist": "Men I Trust",
+      "album": "Show Me How - Single",
+      "releaseYear": "2018",
+      "duration": "3:35",
+      "durationMs": 215111,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/57/39/cf5739e6-332a-e64c-bed0-b763893c0517/artwork.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/eb/69/88eb69f2-9029-7791-b54f-55e18a05cc99/mzaf_15673037154131469534.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/show-me-how/1719975687?i=1719975688&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Men+I+Trust+Show+Me+How",
+      "rawBpm": null,
+      "rawGainDb": -11.0,
+      "rawDeezerRank": 739204,
+      "dna": {
+        "genreVibe": 36,
+        "texture": 65,
+        "bpm": 86,
+        "energy": 42,
+        "obscurity": 12,
+        "acousticness": 70
+      },
+      "tags": {
+        "editorial": [
+          "Indie Groove",
+          "Pop",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "indie pop",
+          "dream pop",
+          "neo-psychedelia",
+          "bedroom pop",
+          "downtempo"
+        ],
+        "textureLabel": "Chorus Bass Glide"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1440822691",
+      "videoId": null,
+      "itunesId": "1440822691",
+      "deezerId": "1379123002",
+      "isrc": "GBAAN7200021",
+      "title": "Pink Moon",
+      "artist": "Nick Drake",
+      "album": "A Treasury",
+      "releaseYear": "1972",
+      "duration": "2:04",
+      "durationMs": 123840,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/09/0a/de/090adef8-d0f6-6681-a8b4-f33aa52c2c5c/00602537415816.rgb.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/69/ed/7a69ed33-dc4e-0426-d3b6-2f765f4087b1/mzaf_17112261571749634789.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/pink-moon/1440822546?i=1440822691&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Nick+Drake+Pink+Moon",
+      "rawBpm": null,
+      "rawGainDb": -9.6,
+      "rawDeezerRank": 605896,
+      "dna": {
+        "genreVibe": 4,
+        "texture": 64,
+        "bpm": 96,
+        "energy": 41,
+        "obscurity": 24,
+        "acousticness": 96
+      },
+      "tags": {
+        "editorial": [
+          "Folk",
+          "Alternative Folk",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "folk",
+          "organic",
+          "atmospheric"
+        ],
+        "textureLabel": "Dry Acoustic Fingerpick"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1078923526",
+      "videoId": null,
+      "itunesId": "1078923526",
+      "deezerId": "2791780102",
+      "isrc": "JPH491605000",
+      "title": "Feather (feat. Cise Starr & Akin Yai)",
+      "artist": "Nujabes",
+      "album": "Kei Nishikori Meets Nujabes",
+      "releaseYear": "2006",
+      "duration": "2:56",
+      "durationMs": 175693,
+      "inUserLibrary": true,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ad/18/6b/ad186b39-cd19-fa4d-abe0-bf6860cd8d9d/POCS-30003_jkt.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/94/1f/57941f7d-796f-3643-ac12-0e96c214e3e9/mzaf_10549193640541459923.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/feather-feat-cise-starr-akin-yai/1078923064?i=1078923526&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Nujabes+Feather+%28feat.+Cise+Starr+%26+Akin+Yai%29",
+      "rawBpm": null,
+      "rawGainDb": -6.3,
+      "rawDeezerRank": 629956,
+      "dna": {
+        "genreVibe": 40,
+        "texture": 18,
+        "bpm": 92,
+        "energy": 70,
+        "obscurity": 21,
+        "acousticness": 66
+      },
+      "tags": {
+        "editorial": [
+          "Jazz Boom Bap",
+          "Hip-Hop/Rap",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "instrumental hip hop",
+          "instrumental",
+          "hip hop",
+          "alternative hip hop",
+          "jazz fusion"
+        ],
+        "textureLabel": "Dusty Piano Loop"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1659656229",
+      "videoId": null,
+      "itunesId": "1659656229",
+      "deezerId": "2183536787",
+      "isrc": "GBBKS2200249",
+      "title": "Good Lies",
+      "artist": "Overmono",
+      "album": "Good Lies",
+      "releaseYear": "2023",
+      "duration": "2:40",
+      "durationMs": 160127,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e9/6d/1a/e96d1ab0-0176-685c-1f4d-01e73e91a925/191404901076.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/7b/ed/077bed65-3a30-7f61-330d-7d69641c77ed/mzaf_6385743026952814744.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/good-lies/1659656223?i=1659656229&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Overmono+Good+Lies",
+      "rawBpm": null,
+      "rawGainDb": -7.9,
+      "rawDeezerRank": 481115,
+      "dna": {
+        "genreVibe": 96,
+        "texture": 34,
+        "bpm": 132,
+        "energy": 79,
+        "obscurity": 38,
+        "acousticness": 19
+      },
+      "tags": {
+        "editorial": [
+          "UK Club",
+          "Electronic",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "uk club",
+          "electronic",
+          "rhythmic"
+        ],
+        "textureLabel": "Chopped Vocal Break"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1342585627",
+      "videoId": null,
+      "itunesId": "1342585627",
+      "deezerId": "496911822",
+      "isrc": "GBCVZ1700227",
+      "title": "Wide Awake",
+      "artist": "Parquet Courts",
+      "album": "Wide Awake!",
+      "releaseYear": "2018",
+      "duration": "2:39",
+      "durationMs": 158907,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/00/1e/8e001ef8-c8c8-cdaf-de29-196184ce4db4/191402000153.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/0b/c9/500bc9e9-c30c-7aff-3109-fb7f4d982bfd/mzaf_10508582897872884135.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/wide-awake/1342585603?i=1342585627&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Parquet+Courts+Wide+Awake",
+      "rawBpm": null,
+      "rawGainDb": -7.4,
+      "rawDeezerRank": 368341,
+      "dna": {
+        "genreVibe": 15,
+        "texture": 16,
+        "bpm": 120,
+        "energy": 86,
+        "obscurity": 53,
+        "acousticness": 87
+      },
+      "tags": {
+        "editorial": [
+          "Indie Rock",
+          "Alternative",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "indie rock",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Rattling Cowbell"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1444219274",
+      "videoId": null,
+      "itunesId": "1444219274",
+      "deezerId": "16483790",
+      "isrc": "USBN21100478",
+      "title": "Afro Blue (feat. Erykah Badu)",
+      "artist": "Robert Glasper",
+      "album": "The Best of Blue Note",
+      "releaseYear": "2012",
+      "duration": "5:09",
+      "durationMs": 309307,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/a0/30/04a030f3-aab5-53cb-eae1-9452cd3db6ab/14UMGIM07545.rgb.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/9f/2c/f69f2c71-44dd-1eca-c978-e2f1fb394802/mzaf_17038842896323290575.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/afro-blue-feat-erykah-badu/1444218805?i=1444219274&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Robert+Glasper+Afro+Blue+%28feat.+Erykah+Badu%29",
+      "rawBpm": 97.5,
+      "rawGainDb": -10.3,
+      "rawDeezerRank": 376512,
+      "dna": {
+        "genreVibe": 20,
+        "texture": 34,
+        "bpm": 98,
+        "energy": 51,
+        "obscurity": 51,
+        "acousticness": 83
+      },
+      "tags": {
+        "editorial": [
+          "Jazz Fusion",
+          "Jazz",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "jazz",
+          "neo soul",
+          "hip hop",
+          "progressive",
+          "soul"
+        ],
+        "textureLabel": "Deep Pocket Keys"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1514192732",
+      "videoId": null,
+      "itunesId": "1514192732",
+      "deezerId": "466214272",
+      "isrc": "UKA2G1608004",
+      "title": "Talk To Me You'll Understand",
+      "artist": "Ross from Friends",
+      "album": "You'll Understand - Single",
+      "releaseYear": "2017",
+      "duration": "6:57",
+      "durationMs": 417100,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/b1/9c/58b19c34-4fcc-67ad-88f2-bbcf3bc4a5e3/5056052789887_cover.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/94/64/40946413-4d67-3b4b-f71f-0037d872bdc8/mzaf_17904301180209363564.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/talk-to-me-youll-understand/1514192731?i=1514192732&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Ross+from+Friends+Talk+To+Me+You%27ll+Understand",
+      "rawBpm": 126.0,
+      "rawGainDb": -12.5,
+      "rawDeezerRank": 332809,
+      "dna": {
+        "genreVibe": 88,
+        "texture": 50,
+        "bpm": 126,
+        "energy": 52,
+        "obscurity": 57,
+        "acousticness": 26
+      },
+      "tags": {
+        "editorial": [
+          "Lo-Fi House",
+          "House",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "lo-fi house",
+          "electronic",
+          "rhythmic"
+        ],
+        "textureLabel": "Tape-Warped Pads"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1138217731",
+      "videoId": null,
+      "itunesId": "1138217731",
+      "deezerId": "140875593",
+      "isrc": "UK7MC1600030",
+      "title": "(No One Knows Me) Like the Piano",
+      "artist": "Sampha",
+      "album": "Process",
+      "releaseYear": "2017",
+      "duration": "3:38",
+      "durationMs": 218160,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/95/8d/ed/958ded66-ec58-2347-caa3-dfa2c0e417e1/889030015860.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/24/3f/b7243fcc-9cc3-2f55-6735-fdae3bbfb3db/mzaf_13272560110543197176.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/no-one-knows-me-like-the-piano/1138217713?i=1138217731&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Sampha+%28No+One+Knows+Me%29+Like+the+Piano",
+      "rawBpm": null,
+      "rawGainDb": -13.4,
+      "rawDeezerRank": 624117,
+      "dna": {
+        "genreVibe": 30,
+        "texture": 68,
+        "bpm": 78,
+        "energy": 32,
+        "obscurity": 22,
+        "acousticness": 75
+      },
+      "tags": {
+        "editorial": [
+          "Alt Soul",
+          "Electronic",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "alt soul",
+          "organic",
+          "atmospheric"
+        ],
+        "textureLabel": "Close-Mic Upright"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1544474461",
+      "videoId": null,
+      "itunesId": "1544474461",
+      "deezerId": "1362605812",
+      "isrc": "GBBPW2000224",
+      "title": "Narrator",
+      "artist": "Squid & Martha Skye Murphy",
+      "album": "Bright Green Field",
+      "releaseYear": "2021",
+      "duration": "8:29",
+      "durationMs": 508733,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/1f/cd/f71fcd9d-0705-687e-d31e-5580355c8ba8/0801061031435.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/e2/02/4ce202bd-c120-5d94-68e3-389760fa5877/mzaf_6245098959850246306.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/narrator/1544474458?i=1544474461&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Squid+%26+Martha+Skye+Murphy+Narrator",
+      "rawBpm": null,
+      "rawGainDb": -9.8,
+      "rawDeezerRank": 252262,
+      "dna": {
+        "genreVibe": 18,
+        "texture": 22,
+        "bpm": 130,
+        "energy": 76,
+        "obscurity": 73,
+        "acousticness": 84
+      },
+      "tags": {
+        "editorial": [
+          "Post-Punk",
+          "Indie Rock",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "post-punk",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Motorik Tension"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1419804182",
+      "videoId": null,
+      "itunesId": "1419804182",
+      "deezerId": "355426501",
+      "isrc": "USEE10609002",
+      "title": "French Disko",
+      "artist": "Stereolab",
+      "album": "Refried Ectoplasm (Switched On, Vol. 2)",
+      "releaseYear": "1995",
+      "duration": "3:36",
+      "durationMs": 215826,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/25/6e/ab/256eabcd-8748-609a-6d6b-2841aceb814b/5060384613956.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/a3/af/c9a3afdd-6f41-692d-656a-301374b16796/mzaf_4828121908494515302.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/french-disko/1419803740?i=1419804182&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Stereolab+French+Disko",
+      "rawBpm": 150.9,
+      "rawGainDb": -9.5,
+      "rawDeezerRank": 316567,
+      "dna": {
+        "genreVibe": 38,
+        "texture": 36,
+        "bpm": 151,
+        "energy": 73,
+        "obscurity": 59,
+        "acousticness": 67
+      },
+      "tags": {
+        "editorial": [
+          "Motorik",
+          "Alternative",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "indie pop",
+          "experimental rock",
+          "noise pop",
+          "art pop",
+          "post-rock"
+        ],
+        "textureLabel": "Analog Organ Pulse"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1816015319",
+      "videoId": null,
+      "itunesId": "1816015319",
+      "deezerId": "436679922",
+      "isrc": "US64G1737302",
+      "title": "Mystery of Love",
+      "artist": "Sufjan Stevens",
+      "album": "Call Me by Your Name (Original Motion Picture Soundtrack)",
+      "releaseYear": "2004",
+      "duration": "4:09",
+      "durationMs": 248965,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/7b/8e/db7b8e26-c198-903e-671e-e6b56859db5b/43396499461.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/ea/fe/aceafe4c-04b7-e3d1-fe42-7bb8e0f0498e/mzaf_16090198111311869401.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/mystery-of-love/1816014310?i=1816015319&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Sufjan+Stevens+Mystery+of+Love",
+      "rawBpm": 108.0,
+      "rawGainDb": -13.7,
+      "rawDeezerRank": 385195,
+      "dna": {
+        "genreVibe": 10,
+        "texture": 72,
+        "bpm": 108,
+        "energy": 28,
+        "obscurity": 49,
+        "acousticness": 96
+      },
+      "tags": {
+        "editorial": [
+          "Chamber Folk",
+          "Soundtrack",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "chamber folk",
+          "organic",
+          "atmospheric"
+        ],
+        "textureLabel": "Nylon Strings & Air"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1197789431",
+      "videoId": null,
+      "itunesId": "1197789431",
+      "deezerId": "140787083",
+      "isrc": "US25X1090547",
+      "title": "Them Changes",
+      "artist": "Thundercat",
+      "album": "Drunk",
+      "releaseYear": "2015",
+      "duration": "3:08",
+      "durationMs": 188454,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/e8/0c/0ae80cc1-e4c2-5e14-4dc2-3dfefb013896/5054429007756.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/31/62/1d3162b7-750a-117c-aff8-f81a6b644f7c/mzaf_17255235749372432606.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/them-changes/1197789099?i=1197789431&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Thundercat+Them+Changes",
+      "rawBpm": null,
+      "rawGainDb": -9.0,
+      "rawDeezerRank": 632012,
+      "dna": {
+        "genreVibe": 24,
+        "texture": 16,
+        "bpm": 82,
+        "energy": 72,
+        "obscurity": 19,
+        "acousticness": 80
+      },
+      "tags": {
+        "editorial": [
+          "Future Funk",
+          "R&B/Soul",
+          "Downtempo"
+        ],
+        "lastfm": [
+          "jazz fusion",
+          "funk",
+          "electronica",
+          "soul",
+          "nu jazz"
+        ],
+        "textureLabel": "Slap Bass Filter"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "musicbrainz_cc0",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1372737664",
+      "videoId": null,
+      "itunesId": "1372737664",
+      "deezerId": "487316692",
+      "isrc": "GBCEL1800127",
+      "title": "Gladly",
+      "artist": "Tirzah",
+      "album": "Devotion",
+      "releaseYear": "2018",
+      "duration": "3:41",
+      "durationMs": 221080,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cc/f7/42/ccf742e6-d991-8f8d-7a70-8b5c1e53c1b6/887828039463.png/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/56/81/6e5681f4-b604-6f16-2be4-4ff5a63896b3/mzaf_11674142093909195156.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/gladly/1372735578?i=1372737664&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Tirzah+Gladly",
+      "rawBpm": 130.0,
+      "rawGainDb": -14.9,
+      "rawDeezerRank": 235190,
+      "dna": {
+        "genreVibe": 60,
+        "texture": 62,
+        "bpm": 130,
+        "energy": 26,
+        "obscurity": 75,
+        "acousticness": 49
+      },
+      "tags": {
+        "editorial": [
+          "Leftfield R&B",
+          "Alternative",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "leftfield r&b",
+          "electronic",
+          "atmospheric"
+        ],
+        "textureLabel": "Detuned Lo-Fi Keys"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1583617177",
+      "videoId": null,
+      "itunesId": "1583617177",
+      "deezerId": "1475659002",
+      "isrc": "US22N1913107",
+      "title": "Freelance",
+      "artist": "Toro y Moi",
+      "album": "Outer Peace",
+      "releaseYear": "2018",
+      "duration": "3:46",
+      "durationMs": 225915,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9c/bb/36/9cbb362c-03bc-8a65-cc80-62c38039eeaf/65468.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/35/69/cf3569a2-32f2-9a83-33ce-7bb212bd98f3/mzaf_1129899808127980631.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/freelance/1583616655?i=1583617177&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Toro+y+Moi+Freelance",
+      "rawBpm": null,
+      "rawGainDb": -9.1,
+      "rawDeezerRank": 204756,
+      "dna": {
+        "genreVibe": 74,
+        "texture": 22,
+        "bpm": 120,
+        "energy": 72,
+        "obscurity": 83,
+        "acousticness": 38
+      },
+      "tags": {
+        "editorial": [
+          "Electro Funk",
+          "Electronic",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "electro funk",
+          "electronic",
+          "rhythmic"
+        ],
+        "textureLabel": "Rubber Synth Boogie"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1178742603",
+      "videoId": null,
+      "itunesId": "1178742603",
+      "deezerId": "70769609",
+      "isrc": "USLB11110081",
+      "title": "Atomic Bomb",
+      "artist": "William Onyeabor",
+      "album": "Atomic Bomb",
+      "releaseYear": "1978",
+      "duration": "8:00",
+      "durationMs": 480147,
+      "inUserLibrary": true,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a9/3f/fe/a93ffeb6-f1f0-9ef8-2cec-8dd66209a1f2/680899503327.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/0f/c4/a60fc45b-3838-f7cf-99ec-016fec3af954/mzaf_2701020254541283927.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/atomic-bomb/1178742497?i=1178742603&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=William+Onyeabor+Atomic+Bomb",
+      "rawBpm": 116.5,
+      "rawGainDb": -11.6,
+      "rawDeezerRank": 164267,
+      "dna": {
+        "genreVibe": 56,
+        "texture": 16,
+        "bpm": 116,
+        "energy": 64,
+        "obscurity": 90,
+        "acousticness": 52
+      },
+      "tags": {
+        "editorial": [
+          "Afro-Synth",
+          "African",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "afro-synth",
+          "electronic",
+          "rhythmic"
+        ],
+        "textureLabel": "Analog Funk Clav"
+      },
+      "provenance": {
+        "bpmSource": "deezer_measured",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1359194304",
+      "videoId": null,
+      "itunesId": "1359194304",
+      "deezerId": "472878712",
+      "isrc": "GBMAE7801219",
+      "title": "Outdoor Miner",
+      "artist": "Wire",
+      "album": "Outdoor Miner - Single",
+      "releaseYear": "1978",
+      "duration": "2:54",
+      "durationMs": 174156,
+      "inUserLibrary": false,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5a/b6/d4/5ab6d40c-542f-125e-3209-71687bf1868a/cover.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/cc/45/47cc45a9-19b1-5f9d-f627-b1192a14164f/mzaf_4404884974270150449.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/outdoor-miner/1359194195?i=1359194304&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Wire+Outdoor+Miner",
+      "rawBpm": null,
+      "rawGainDb": -9.5,
+      "rawDeezerRank": 264816,
+      "dna": {
+        "genreVibe": 18,
+        "texture": 28,
+        "bpm": 130,
+        "energy": 68,
+        "obscurity": 69,
+        "acousticness": 85
+      },
+      "tags": {
+        "editorial": [
+          "Post-Punk",
+          "Alternative",
+          "Uptempo"
+        ],
+        "lastfm": [
+          "post-punk",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Crisp Snare Wire"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    },
+    {
+      "id": "trk_1683439012",
+      "videoId": null,
+      "itunesId": "1683439012",
+      "deezerId": "2310067525",
+      "isrc": "GBAYE2300245",
+      "title": "Black Classical Music (feat. Venna & Charlie Stacey)",
+      "artist": "Yussef Dayes",
+      "album": "Black Classical Music",
+      "releaseYear": "2023",
+      "duration": "5:19",
+      "durationMs": 319040,
+      "inUserLibrary": true,
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d4/21/b3/d421b356-6a90-dbad-de33-cfe591eb32e6/075597903331.jpg/400x400bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/95/82/d9958212-fce7-215b-9006-96f43f53a8f5/mzaf_17103233009897210440.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/us/album/black-classical-music-feat-venna-charlie-stacey/1683439010?i=1683439012&uo=4",
+      "ytMusicUrl": "https://music.youtube.com/search?q=Yussef+Dayes+Black+Classical+Music+%28feat.+Venna+%26+Charlie+Stacey%29",
+      "rawBpm": null,
+      "rawGainDb": -10.8,
+      "rawDeezerRank": 133864,
+      "dna": {
+        "genreVibe": 20,
+        "texture": 18,
+        "bpm": 106,
+        "energy": 62,
+        "obscurity": 95,
+        "acousticness": 83
+      },
+      "tags": {
+        "editorial": [
+          "Nu Jazz",
+          "Jazz",
+          "Mid-Groove"
+        ],
+        "lastfm": [
+          "nu jazz",
+          "organic",
+          "rhythmic"
+        ],
+        "textureLabel": "Live Breakbeat Kit"
+      },
+      "provenance": {
+        "bpmSource": "curated_fallback",
+        "energySource": "deezer_gain_blend",
+        "obscuritySource": "deezer_rank",
+        "tagsSource": "editorial_fallback",
+        "previewSource": "itunes_search_api"
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "videoId": null,
+    "itunesId": "1751255078",
+    "title": "Shark Smile",
+    "artist": "Big Thief",
+    "album": "Capacity",
+    "duration": "3:58",
+    "playCount": 14,
+    "liked": true
+  },
+  {
+    "videoId": null,
+    "itunesId": "893175788",
+    "title": "Archangel",
+    "artist": "Burial",
+    "album": "Untrue",
+    "duration": "3:58",
+    "playCount": 21,
+    "liked": false
+  },
+  {
+    "videoId": null,
+    "itunesId": "1220608812",
+    "title": "Vitamin C",
+    "artist": "Can",
+    "album": "The Singles",
+    "duration": "3:33",
+    "playCount": 28,
+    "liked": true
+  },
+  {
+    "videoId": null,
+    "itunesId": "1537526295",
+    "title": "Scratchcard Lanyard",
+    "artist": "Dry Cleaning",
+    "album": "Scratchcard Lanyard - Single",
+    "duration": "4:07",
+    "playCount": 35,
+    "liked": false
+  },
+  {
+    "videoId": null,
+    "itunesId": "1098176721",
+    "title": "People Everywhere (Still Alive)",
+    "artist": "Khruangbin",
+    "album": "The Universe Smiles Upon You",
+    "duration": "2:39",
+    "playCount": 42,
+    "liked": true
+  },
+  {
+    "videoId": null,
+    "itunesId": "1078923526",
+    "title": "Feather (feat. Cise Starr & Akin Yai)",
+    "artist": "Nujabes",
+    "album": "Kei Nishikori Meets Nujabes",
+    "duration": "2:56",
+    "playCount": 49,
+    "liked": false
+  },
+  {
+    "videoId": null,
+    "itunesId": "1178742603",
+    "title": "Atomic Bomb",
+    "artist": "William Onyeabor",
+    "album": "Atomic Bomb",
+    "duration": "8:00",
+    "playCount": 15,
+    "liked": true
+  },
+  {
+    "videoId": null,
+    "itunesId": "1683439012",
+    "title": "Black Classical Music (feat. Venna & Charlie Stacey)",
+    "artist": "Yussef Dayes",
+    "album": "Black Classical Music",
+    "duration": "5:19",
+    "playCount": 22,
+    "liked": false
+  }
+]

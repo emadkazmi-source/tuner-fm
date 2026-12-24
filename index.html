@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TUNER.FM — Tactile, Genre-Less Personal Music Discovery</title>
+  <meta
+    name="description"
+    content="Steer personal music discovery by tempo, vibe, texture, energy, and obscurity using tactile rotary dials and locally saved snapshots. Zero algorithms, zero cloud profiling."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23191917' stroke='%2345433d' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23e89b3c'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Receiver Top Bar -->
+    <header class="receiver-bar" id="receiver-bar">
+      <div class="brand-group">
+        <div class="brand-mark" aria-hidden="true">
+          <span class="brand-led"></span>
+        </div>
+        <div>
+          <h1 class="brand-title">TUNER.FM</h1>
+          <p class="brand-sub">Genre-less local discovery console</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <span class="prototype-badge" id="prototype-badge" title="Simulated YT Music bridge with real public metadata and 30s previews">
+          Prototype Mode (Simulated YT Music Bridge)
+        </span>
+        <button type="button" class="btn btn-primary" id="open-export-btn">
+          <span class="btn-icon" aria-hidden="true">↗</span>
+          <span>Send Mix to YT Music</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="console-main">
+      <!-- 5-Dial Rotary Control Deck -->
+      <section class="chassis-panel deck-panel" aria-labelledby="deck-heading">
+        <div class="panel-header">
+          <div class="panel-title-wrap">
+            <h2 class="silkscreen-label" id="deck-heading">Rotary Control Deck</h2>
+            <span class="panel-meta mono" id="deck-readout-summary">Neutral center · 115 BPM</span>
+          </div>
+          <div class="deck-header-actions">
+            <button type="button" class="btn btn-ghost btn-sm" id="reset-neutral-btn" title="Return all 5 dials to neutral center without deleting saved snapshots">
+              Reset to Neutral
+            </button>
+          </div>
+        </div>
+
+        <div class="dials-rack" id="dials-rack" role="group" aria-label="Five rotary discovery dials">
+          <!-- Rendered by components/rotaryDial.js -->
+        </div>
+      </section>
+
+      <!-- User-Owned Local Snapshots Strip (Zero Hardcoded Presets) -->
+      <section class="chassis-panel snapshot-panel" aria-labelledby="snapshots-heading">
+        <div class="snapshot-bar-top">
+          <div class="panel-title-wrap">
+            <h2 class="silkscreen-label" id="snapshots-heading">My Dials</h2>
+            <span class="panel-meta" id="snapshot-count-label">Local device storage only</span>
+          </div>
+
+          <div class="snapshot-toolbar">
+            <button type="button" class="btn btn-accent btn-sm" id="save-dial-toggle-btn" aria-expanded="false" aria-controls="save-dial-popover">
+              + Save My Dial
+            </button>
+            <button type="button" class="btn btn-ghost btn-sm" id="export-snapshots-btn" title="Download your saved dial snapshots as JSON">
+              Export
+            </button>
+            <label class="btn btn-ghost btn-sm file-btn" for="import-snapshots-input" title="Import a saved TUNER.FM snapshots JSON file">
+              Import
+              <input type="file" id="import-snapshots-input" accept="application/json,.json" hidden />
+            </label>
+          </div>
+        </div>
+
+        <!-- Inline Save My Dial Popover -->
+        <form class="save-popover" id="save-dial-popover" hidden>
+          <div class="save-popover-grid">
+            <div class="field-group">
+              <label class="silkscreen-label-sm" for="snapshot-name-input">Snapshot label</label>
+              <input
+                type="text"
+                id="snapshot-name-input"
+                class="text-input"
+                maxlength="48"
+                placeholder="e.g. Rainy walk, Sunday cooking, 2 AM focus"
+                autocomplete="off"
+                required
+              />
+            </div>
+
+            <div class="field-group">
+              <label class="silkscreen-label-sm" for="snapshot-context-select">Time context (optional)</label>
+              <select id="snapshot-context-select" class="select-input">
+                <option value="Anytime">Anytime</option>
+                <option value="Morning">Morning</option>
+                <option value="Afternoon">Afternoon</option>
+                <option value="Evening">Evening</option>
+                <option value="Late Night">Late Night</option>
+              </select>
+            </div>
+
+            <div class="save-popover-actions">
+              <button type="submit" class="btn btn-primary btn-sm" id="confirm-save-dial-btn">Save Locally</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="cancel-save-dial-btn">Cancel</button>
+            </div>
+          </div>
+          <p class="save-popover-preview mono" id="save-popover-dials-preview"></p>
+        </form>
+
+        <!-- Chips Container -->
+        <div class="snapshot-chips" id="snapshot-chips" aria-live="polite">
+          <!-- Rendered by components/snapshotBar.js -->
+        </div>
+      </section>
+
+      <!-- Live Ranked Matches Queue -->
+      <section class="chassis-panel queue-panel" aria-labelledby="queue-heading">
+        <div class="queue-header">
+          <div class="panel-title-wrap">
+            <h2 class="silkscreen-label" id="queue-heading">Live Matches</h2>
+            <span class="panel-meta mono" id="queue-status-meta">Loading real public catalog…</span>
+          </div>
+
+          <div class="queue-controls">
+            <button type="button" class="btn btn-accent btn-sm" id="audition-top5-btn" title="Play #1 and auto-advance through the top 5 tracks">
+              <span aria-hidden="true">▶</span> Audition Top 5
+            </button>
+
+            <button
+              type="button"
+              class="btn btn-ghost btn-sm toggle-btn"
+              id="blind-mode-btn"
+              aria-pressed="false"
+              title="Hide tags and match scores until you reveal or vote Hit/Miss"
+            >
+              Blind Mode
+            </button>
+
+            <button
+              type="button"
+              class="btn btn-ghost btn-sm toggle-btn"
+              id="discovery-only-btn"
+              aria-pressed="false"
+              title="Exclude tracks already marked in your seed library"
+            >
+              Discovery Only
+            </button>
+
+            <div class="segmented-control" role="group" aria-label="Results shown">
+              <button type="button" class="seg-btn" data-limit="8" id="limit-8-btn">8</button>
+              <button type="button" class="seg-btn is-active" data-limit="10" id="limit-10-btn">10</button>
+              <button type="button" class="seg-btn" data-limit="12" id="limit-12-btn">12</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Local Hypothesis Self-Test Summary (Collapsible / Subtle) -->
+        <div class="session-check-bar" id="session-check-bar">
+          <!-- Rendered by components/trackList.js -->
+        </div>
+
+        <!-- Track List -->
+        <div class="track-list" id="track-list" role="list">
+          <div class="catalog-loading">Loading verified public tracks &amp; previews…</div>
+        </div>
+
+        <!-- Attribution Footer -->
+        <footer class="console-footer">
+          <p id="catalog-attribution">
+            Audio previews (30s AAC) streamed directly from the public <strong>iTunes Search API</strong> ·
+            BPM, loudness gain &amp; popularity rank via <strong>Deezer Public API</strong> ·
+            Crowd folksonomy tags via <strong>MusicBrainz (CC0)</strong>.
+            All dial states, snapshots &amp; Hit/Miss checks remain <strong>100% local</strong> in your browser.
+          </p>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <!-- Persistent Hi-Fi Now Playing Deck -->
+  <aside class="now-playing-bar is-idle" id="now-playing-bar" aria-label="Audio preview player">
+    <div class="np-inner">
+      <div class="np-track">
+        <img class="np-art" id="np-art" src="" alt="" hidden />
+        <div class="np-art-placeholder" id="np-art-placeholder" aria-hidden="true">♪</div>
+        <div class="np-meta">
+          <div class="np-title" id="np-title">Select any track or press Audition Top 5</div>
+          <div class="np-artist" id="np-artist">Real 30-second previews · In-browser playback</div>
+        </div>
+      </div>
+
+      <div class="np-center">
+        <div class="np-transport">
+          <button type="button" class="icon-btn" id="np-prev-btn" aria-label="Previous track in queue" disabled>⏮</button>
+          <button type="button" class="np-play-btn" id="np-play-btn" aria-label="Play or pause preview" disabled>▶</button>
+          <button type="button" class="icon-btn" id="np-next-btn" aria-label="Next track in queue" disabled>⏭</button>
+          <button type="button" class="np-auto-btn is-active" id="np-auto-btn" aria-pressed="true" title="Auto-advance to next track when preview ends">
+            Auto
+          </button>
+        </div>
+
+        <div class="np-progress-row">
+          <span class="np-time mono" id="np-time-current">0:00</span>
+          <input type="range" class="np-scrub" id="np-scrub" min="0" max="30" step="0.1" value="0" aria-label="Seek preview" disabled />
+          <span class="np-time mono" id="np-time-total">0:30</span>
+        </div>
+      </div>
+
+      <div class="np-right">
+        <div class="np-vote-group" id="np-vote-group" aria-label="Rate current track">
+          <button type="button" class="vote-btn vote-hit" id="np-hit-btn" disabled title="Matches what you dialed">Hit</button>
+          <button type="button" class="vote-btn vote-miss" id="np-miss-btn" disabled title="Missed what you dialed">Miss</button>
+        </div>
+        <div class="np-volume-wrap">
+          <span class="np-vol-icon" aria-hidden="true">🔊</span>
+          <input type="range" class="np-volume" id="np-volume" min="0" max="1" step="0.02" value="0.82" aria-label="Volume" />
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Slide-Over Export Drawer ("Send Mix to YT Music") -->
+  <div class="drawer-backdrop" id="export-backdrop" hidden></div>
+  <aside class="export-drawer" id="export-drawer" role="dialog" aria-modal="true" aria-labelledby="export-drawer-title" hidden>
+    <div class="drawer-header">
+      <div>
+        <p class="silkscreen-label-sm">Prototype Mode (Simulated YT Music Bridge)</p>
+        <h2 class="drawer-title" id="export-drawer-title">Send Mix to YT Music</h2>
+      </div>
+      <button type="button" class="icon-btn" id="close-export-btn" aria-label="Close export drawer">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="drawer-notice">
+        No live Google OAuth credentials are configured in v1. Below is the exact ordered queue payload
+        ready for <code>create_playlist()</code> + <code>add_playlist_items()</code> once a local
+        <code>ytmusicapi</code> bridge is attached.
+      </div>
+
+      <div class="field-group">
+        <label class="silkscreen-label-sm" for="export-mix-title">Mix title</label>
+        <input type="text" id="export-mix-title" class="text-input" maxlength="64" />
+      </div>
+
+      <div class="export-summary-strip mono" id="export-summary-strip"></div>
+
+      <div class="export-preview-list" id="export-preview-list"></div>
+
+      <div class="field-group">
+        <div class="json-label-row">
+          <span class="silkscreen-label-sm">Generated Playlist Payload (JSON)</span>
+          <span class="mono panel-meta">No network calls</span>
+        </div>
+        <pre class="json-output mono" id="export-json-output"></pre>
+      </div>
+
+      <div class="simulate-result" id="simulate-result" hidden></div>
+    </div>
+
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-primary" id="simulate-sync-btn">Simulate Playlist Sync</button>
+      <button type="button" class="btn btn-ghost" id="copy-export-json-btn">Copy JSON</button>
+      <button type="button" class="btn btn-ghost" id="download-export-json-btn">Download .json</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification Region -->
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./app.js"></script>
+  <script>
+    (function () {
+      function checkBoot() {
+        setTimeout(function () {
+          if (window.__TUNER_BOOTED__) return;
+          var meta = document.getElementById("queue-status-meta");
+          if (meta) meta.textContent = "Module script did not start";
+          var list = document.getElementById("track-list");
+          if (!list) return;
+          if (window.location.protocol === "file:") {
+            list.innerHTML =
+              '<div class="catalog-loading">' +
+              "<strong>Browser blocked module loading over file://</strong><br /><br />" +
+              "You opened <code>index.html</code> directly from disk (<code>file://</code>), which blocks ES modules in browsers.<br />" +
+              "Either double-click <code>standalone.html</code> (no server needed) OR run <code>python3 serve.py</code> inside the <code>tuner-fm</code> folder and open <code>http://localhost:4173</code> in your browser." +
+              "</div>";
+          } else {
+            list.innerHTML =
+              '<div class="catalog-loading">' +
+              "<strong>Browser blocked app.js from executing</strong><br /><br />" +
+              "The browser blocked <code>app.js</code> (this commonly happens on Windows when <code>python -m http.server</code> serves <code>.js</code> files as <code>text/plain</code>).<br />" +
+              "Run <code>python3 serve.py</code> inside the <code>tuner-fm</code> folder instead, or open <code>standalone.html</code> directly." +
+              "</div>";
+          }
+        }, 300);
+      }
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", checkBoot);
+      } else {
+        checkBoot();
+      }
+    })();
+  </script>
+</body>
+</html>
